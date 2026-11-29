@@ -8,4 +8,4 @@ description = "Zellij Slashes Pane: a Zellij plugin that fills its area with sla
 repository = "https://github.com/fulldecent/zellij-plugin-template"
 
 [dependencies]
-zellij-tile = "0.45.1"
+zellij-tile = "0.46.1"
