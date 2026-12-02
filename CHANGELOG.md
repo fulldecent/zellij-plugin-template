@@ -7,6 +7,26 @@
 - Release Please uses the `rust` release type, so the release pull request bumps `Cargo.toml`. The tag stays `vMAJOR.MINOR.PATCH`.
 - Snapshot tests run every `shots/*.yaml`. `screenshot.svg` stays at the repository root. Other pictures stay beside their YAML scripts.
 
+## [1.0.0](https://github.com/fulldecent/zellij-plugin-template/compare/v0.5.0...v1.0.0) (2026-12-02)
+
+
+### Features
+
+* attest the download URL and the latest manifest ([fe3e05b](https://github.com/fulldecent/zellij-plugin-template/commit/fe3e05b84127ae5873a93e2d53bc5d46c9091a1a))
+* target Zellij 0.46 ([b71dedb](https://github.com/fulldecent/zellij-plugin-template/commit/b71dedbc023495efa485274c013e5803234e46df))
+* target Zellij 0.46 ([80429c2](https://github.com/fulldecent/zellij-plugin-template/commit/80429c2ebb0c4733da70aeb1c9eafec52fa04b40))
+
+
+### Bug Fixes
+
+* install the toolchain before selecting cargo ([f4c224a](https://github.com/fulldecent/zellij-plugin-template/commit/f4c224ab3c0b1ba455ac54df7eac3b1cf2903380))
+* stop the snapshot script when rustup which fails ([cb8df64](https://github.com/fulldecent/zellij-plugin-template/commit/cb8df6472661a678bc327696306fde8193cfb43d))
+
+
+### Miscellaneous Chores
+
+* set the next release to 1.0.0 ([7dcb09c](https://github.com/fulldecent/zellij-plugin-template/commit/7dcb09ccdbf1acd1f0a993608b08bba096834ce1))
+
 ## [0.5.0](https://github.com/fulldecent/zellij-plugin-template/compare/v0.4.0...v0.5.0) (2026-10-13)
 
 
