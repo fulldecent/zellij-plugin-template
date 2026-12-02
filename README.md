@@ -7,7 +7,7 @@
 > * Install/upgrade instructions which allow your customers to avoid compiling
 > * Continuous integration to [check formatting](.github/workflows/lint.yml) and [build and test](.github/workflows/build-test.yml)
 > * A render snapshot checked by [tests/snapshot.sh](tests/snapshot.sh), using [Zellij Plugin Snapshot](https://github.com/fulldecent/zellij-plugin-snapshot)
-> * Automated releases with [Release Please](.github/workflows/release.yml) and SLSA provenance attestation
+> * Automated releases with [Release Please](.github/workflows/release.yml), SLSA provenance, a versioned download URL, and a link to the current attestation
 > * A shared [Rust toolchain](rust-toolchain.toml) for local development and CI
 > * A minimal implementation to extend, which is suitable for every plugin type (status bar, tab bar, pane, floating pane)
 >
@@ -293,7 +293,7 @@ Use `fix:`, `feat:` or `BREAKING CHANGE:` in your commit messages. When you push
 
 The [release workflow](.github/workflows/release.yml) uses Release Please's `rust` release type. That pull request bumps the version in [Cargo.toml](Cargo.toml) and [Cargo.lock](Cargo.lock). The package name is `plugin`. `include-component-in-tag: false` keeps the tag `vMAJOR.MINOR.PATCH`. A tag shaped `plugin-v1.2.3` does not pass the publish step.
 
-The released binary is named `com.github.fulldecent.zellij-plugin-template.wasm`. [Build and test](.github/workflows/build-test.yml) builds and tests that wasm, then attests and uploads it. The release also includes `com.github.fulldecent.zellij-plugin-template.wasm.sigstore.jsonl`. The sidecar records the release version. The wasm file name is stable across versions.
+The released binary is named `com.github.fulldecent.zellij-plugin-template.wasm`. [Build and test](.github/workflows/build-test.yml) builds and tests that wasm, then attests and uploads it. The release also includes `com.github.fulldecent.zellij-plugin-template.wasm.sigstore.jsonl`. The sidecar records the release version, the versioned download URL for that wasm, and a link to the current attestation file. The wasm file name is stable across versions.
 
 > [!NOTE]
 > In your GitHub repository settings, under Actions, General, Workflow permissions, select read and write permissions and check "Allow GitHub Actions to create and approve pull requests". Under General, Releases, enable release immutability. Attestations are available for public repositories; private repositories require GitHub Enterprise Cloud. Release Please needs write access to open the release draft pull request.
