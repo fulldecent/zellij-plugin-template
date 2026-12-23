@@ -7,6 +7,16 @@
 - Release Please uses the `rust` release type, so the release pull request bumps `Cargo.toml`. The tag stays `vMAJOR.MINOR.PATCH`.
 - Snapshot tests run every `shots/*.yaml`. `screenshot.svg` stays at the repository root. Other pictures stay beside their YAML scripts.
 
+## [1.0.1](https://github.com/fulldecent/zellij-plugin-template/compare/v1.0.0...v1.0.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* classify skipped commits by subject and ignore superseded pending releases ([f78bc44](https://github.com/fulldecent/zellij-plugin-template/commit/f78bc44d5707bdd3d025d4361168e6f02bc52260))
+* treat a draft release as still unpublished ([dd7fb5f](https://github.com/fulldecent/zellij-plugin-template/commit/dd7fb5fb752de90ddb2ef821e73d688eb0e6c157))
+* use a published release or the bootstrap tag as the scan baseline ([7eec3e1](https://github.com/fulldecent/zellij-plugin-template/commit/7eec3e183ade70dbc32cd7335070ac51d2710f5e))
+* use an unreleased version tag as the bootstrap scan baseline ([794d219](https://github.com/fulldecent/zellij-plugin-template/commit/794d2190faae2f74ed00ccfa611fa4144a480605))
+
 ## [1.0.0](https://github.com/fulldecent/zellij-plugin-template/compare/v0.5.0...v1.0.0) (2026-12-02)
 
 
